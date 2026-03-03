@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoanPilot.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ddb546e4489a2ff12a1c23aa91590ede96383dba")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoanPilot.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoanPilot.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

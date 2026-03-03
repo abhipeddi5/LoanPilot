@@ -9,3 +9,4 @@ C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanP
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\refint\LoanPilot.Domain.dll
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.pdb
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\ref\LoanPilot.Domain.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.sourcelink.json

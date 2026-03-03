@@ -1,0 +1,50 @@
+<div class="container mt-4">
+  <h2 class="mb-4">LoanPilot - Loan Management</h2>
+
+  <div class="card mb-4">
+    <div class="card-body">
+      <div class="row g-3">
+        <div class="col-md-3">
+          <label class="form-label">Applicant Name</label>
+          <input class="form-control" [(ngModel)]="model.applicantName" />
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Income</label>
+          <input type="number" class="form-control" [(ngModel)]="model.income" />
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Loan Amount</label>
+          <input type="number" class="form-control" [(ngModel)]="model.loanAmount" />
+        </div>
+
+        <div class="col-md-3 d-flex align-items-end">
+          <button class="btn btn-primary me-2" (click)="create()">Create</button>
+          <button class="btn btn-secondary" (click)="load()">Refresh</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Applicant</th>
+        <th>Income</th>
+        <th>Loan Amount</th>
+        <th>Status</th>
+        <th>Created</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let l of loans">
+        <td>{{ l.applicantName }}</td>
+        <td>{{ l.income }}</td>
+        <td>{{ l.loanAmount }}</td>
+        <td>{{ l.status }}</td>
+        <td>{{ l.createdOn }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

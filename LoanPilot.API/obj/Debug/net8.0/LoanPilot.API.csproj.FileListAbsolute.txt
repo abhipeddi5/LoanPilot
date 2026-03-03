@@ -108,3 +108,4 @@ C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanP
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.API\obj\Debug\net8.0\LoanPilot.API.pdb
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.API\obj\Debug\net8.0\LoanPilot.API.genruntimeconfig.cache
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.API\obj\Debug\net8.0\ref\LoanPilot.API.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.API\obj\Debug\net8.0\LoanPilot.API.sourcelink.json

@@ -15,3 +15,4 @@ C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanP
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\ref\LoanPilot.Infrastructure.dll
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Infrastructure.runtimeconfig.json
 C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.genruntimeconfig.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.sourcelink.json
