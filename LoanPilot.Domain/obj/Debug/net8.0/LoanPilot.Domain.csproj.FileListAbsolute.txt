@@ -1,0 +1,11 @@
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.AssemblyInfoInputs.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.AssemblyInfo.cs
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.csproj.CoreCompileInputs.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\bin\Debug\net8.0\LoanPilot.Domain.deps.json
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\bin\Debug\net8.0\LoanPilot.Domain.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\bin\Debug\net8.0\LoanPilot.Domain.pdb
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\refint\LoanPilot.Domain.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\LoanPilot.Domain.pdb
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Domain\obj\Debug\net8.0\ref\LoanPilot.Domain.dll

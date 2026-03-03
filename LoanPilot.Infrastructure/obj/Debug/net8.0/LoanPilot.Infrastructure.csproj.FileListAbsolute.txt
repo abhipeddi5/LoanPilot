@@ -1,0 +1,17 @@
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Infrastructure.deps.json
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Infrastructure.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Infrastructure.pdb
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Domain.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Domain.pdb
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.AssemblyInfo.cs
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilo.C70363D8.Up2Date
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\refint\LoanPilot.Infrastructure.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.pdb
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\ref\LoanPilot.Infrastructure.dll
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\bin\Debug\net8.0\LoanPilot.Infrastructure.runtimeconfig.json
+C:\Users\abhip\OneDrive\Documents\Githubproject\LoanPilot_Postgres_Working\LoanPilot.Infrastructure\obj\Debug\net8.0\LoanPilot.Infrastructure.genruntimeconfig.cache
